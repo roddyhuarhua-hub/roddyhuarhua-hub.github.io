@@ -82,7 +82,7 @@ section h2{font-size:clamp(26px,4vw,32px);margin-bottom:6px}
 .tools{font-size:13px;color:var(--muted);margin-top:12px}
 
 /* Videos */
-.videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.videos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .vcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
 .vcard .short{width:100%;max-width:320px;aspect-ratio:9/16;height:auto;margin:0 auto;border:0;border-radius:10px;background:#111}
 .vcard .yt{font-size:14px;font-weight:600}
@@ -178,9 +178,29 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 <section id="proyectos">
   <div class="wrap">
     <h2>Projects</h2>
-    <p class="lead">Three questions about territory and conflict, answered with official data and code anyone can check.</p>
+    <p class="lead">Four questions about territory and conflict, answered with official data and code anyone can check.</p>
 
     <div class="pgrid">
+    <article class="project wide">
+      <figure>
+        <a href="https://github.com/roddyhuarhua-hub/mineria-formal-informal-peru" target="_blank" rel="noopener"><img src="../images/mineria_casos.jpg" alt="Bars: differences in health insurance, formal jobs, medical care and poverty between large-mine host districts and informal gold districts" loading="lazy" width="1400" height="933"></a>
+        <figcaption>Large-mine host districts vs. informal gold areas (ENAHO 2022-2024).</figcaption>
+      </figure>
+      <div>
+        <span class="tag">Publication · MINEM + REINFO + ENAHO + UNDP</span>
+        <h3>Formal and informal mining: what do the data say about education, health and housing?</h3>
+        <p class="qa"><b>Question:</b> does formal mining bring development while informal mining only leaves harm, or do the data tell another story?</p>
+        <p class="qa">I classified Peru’s 1,874 districts using Ministry of Energy and Mines output and 22,599 REINFO informal-mining registrations, and compared 101,790 ENAHO households (2022-2024) and UNDP district HDI against similar areas.</p>
+        <div class="result">In informal gold areas (Madre de Dios, Pataz, La Rinconada) poverty is the same, but health insurance is <strong>10 points</strong> lower and the HDI is <strong>5 points</strong> lower: people live a year and a half less. Where large-scale mining operates there is no clear harm or benefit.</div>
+        <div class="plinks">
+          <a href="https://github.com/roddyhuarhua-hub/mineria-formal-informal-peru" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>Repository</a>
+          <a href="https://github.com/roddyhuarhua-hub/mineria-formal-informal-peru/blob/main/analisis_mineria_distritos.ipynb" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm7 1.5V9h5.5L13 3.5zM8 13v2h8v-2H8zm0 4v2h5v-2H8z"/></svg>Notebook</a>
+          <a href="#videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>Reel</a>
+        </div>
+        <p class="tools">Python · pandas · statsmodels · geopandas · ENAHO · UNDP HDI</p>
+      </div>
+    </article>
+
     <article class="project wide">
       <figure>
         <a href="https://roddyhuarhua-hub.github.io/Data-Science-Python/" target="_blank" rel="noopener"><img src="../images/conflictos.jpg" alt="Map of socio-environmental conflicts by region, ranking, activity and dialogue processes" loading="lazy" width="1200" height="984"></a>
@@ -248,8 +268,16 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 <section id="videos">
   <div class="wrap">
     <h2>Videos and demo</h2>
-    <p class="lead">One-minute reels about two of the projects (in Spanish). The script comes from the report, and every figure is checked against the source before it is narrated.</p>
+    <p class="lead">Short reels about three of the projects (in Spanish). The script comes from the report, and every figure is checked against the source before it is narrated.</p>
     <div class="videos">
+      <div class="vcard">
+        <iframe class="short" src="https://www.youtube-nocookie.com/embed/YOUTUBE_ID" title="Reel: Formal and informal mining: what do the data say?" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <h3>Formal and informal mining: what do the data say?</h3>
+        <p>104 seconds: from 1,874 districts to the emblematic cases and human development.</p>
+        <p class="ai-note">AI-generated voice: it is my own voice, cloned with Qwen3-TTS. Original music.</p>
+        <a class="yt" href="https://www.youtube.com/shorts/YOUTUBE_ID" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>Watch on YouTube</a>
+        <a class="yt" href="https://github.com/roddyhuarhua-hub/mineria-formal-informal-peru/tree/main/reel" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>Reel code</a>
+      </div>
       <div class="vcard">
         <iframe class="short" src="https://www.youtube-nocookie.com/embed/gzhIKeo-okw" title="Reel: socio-environmental conflicts in Peru" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
         <h3>Socio-environmental conflicts in Peru</h3>
