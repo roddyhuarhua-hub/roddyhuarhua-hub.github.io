@@ -60,7 +60,12 @@ section h2{font-size:clamp(26px,4vw,32px);margin-bottom:6px}
 /* Tarjetas de proyecto */
 .pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .project{display:flex;flex-direction:column;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
-.project:not(.wide) figure img{height:230px;object-fit:contain;background:#fff}
+.project:not(.wide) figure img{height:170px;object-fit:cover;object-position:top;background:#fff}
+/* Tarjetas compactas: solo pregunta, resultado y enlaces */
+.project figcaption,.project p.qa+p.qa,.project .tools{display:none}
+.project h3{font-size:19px;line-height:1.3}
+.project .result{font-size:15px}
+.project{gap:12px;padding:18px}
 .project.wide{grid-column:1/-1;display:grid;grid-template-columns:1.15fr 1fr;gap:28px}
 .project:not(.wide) .plinks{margin-top:auto}
 .project:not(.wide)>div{display:flex;flex-direction:column;flex:1}
@@ -180,7 +185,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
     <p class="lead">Cinco preguntas sobre territorio, riesgo y conflicto, respondidas con datos oficiales y código que cualquiera puede revisar.</p>
 
     <div class="pgrid">
-    <article class="project wide">
+    <article class="project">
       <figure>
         <a href="https://roddyhuarhua-hub.github.io/nino-peru/" target="_blank" rel="noopener"><img src="images/nino_lluvias.jpg" alt="Web con mapa del Perú en semáforo de lluvia y el pronóstico de 7 días para la provincia de Piura" loading="lazy" width="1400" height="1003"></a>
         <figcaption>Herramienta pública: lluvia de 7 días por provincia, actualizada sola dos veces al día.</figcaption>
@@ -199,7 +204,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
       </div>
     </article>
 
-    <article class="project wide">
+    <article class="project">
       <figure>
         <a href="https://github.com/roddyhuarhua-hub/mineria-formal-informal-peru" target="_blank" rel="noopener"><img src="images/mineria_casos.jpg" alt="Barras: diferencias en seguro de salud, empleo formal, atención médica y pobreza entre distritos de gran minería y de oro informal" loading="lazy" width="1400" height="980"></a>
         <figcaption>Distritos sede de gran minería frente a zonas de oro informal (ENAHO 2022-2024).</figcaption>
@@ -220,7 +225,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
       </div>
     </article>
 
-    <article class="project wide">
+    <article class="project">
       <figure>
         <a href="https://roddyhuarhua-hub.github.io/Data-Science-Python/" target="_blank" rel="noopener"><img src="images/conflictos.jpg" alt="Mapa de conflictos socioambientales por departamento, ranking, actividad y procesos de diálogo" loading="lazy" width="1200" height="984"></a>
         <figcaption>Dashboard interactivo: mapa, ranking, actividad y diálogo.</figcaption>
