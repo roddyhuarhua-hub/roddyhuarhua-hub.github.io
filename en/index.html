@@ -178,9 +178,28 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 <section id="proyectos">
   <div class="wrap">
     <h2>Projects</h2>
-    <p class="lead">Four questions about territory and conflict, answered with official data and code anyone can check.</p>
+    <p class="lead">Five questions about territory, risk and conflict, answered with official data and code anyone can check.</p>
 
     <div class="pgrid">
+    <article class="project wide">
+      <figure>
+        <a href="https://roddyhuarhua-hub.github.io/nino-peru/" target="_blank" rel="noopener"><img src="../images/nino_lluvias.jpg" alt="Web with a map of Peru colored by expected rainfall and the 7-day forecast for Piura province" loading="lazy" width="1400" height="1003"></a>
+        <figcaption>Public tool: 7-day rainfall by province, updated automatically twice a day (in Spanish).</figcaption>
+      </figure>
+      <div>
+        <span class="tag">Public tool · INDECI + Open-Meteo</span>
+        <h3>Will it rain hard in my province? El Niño, its damage and a daily forecast</h3>
+        <p class="qa"><b>Question:</b> which provinces suffer most when El Niño rains arrive, and how can people living there be warned in time?</p>
+        <p class="qa">I summarized over 142,000 INDECI emergency records (2003-2025) into a province-level exposure index and joined it to a website that downloads the Open-Meteo forecast every morning and evening with GitHub Actions, with no server and no cost.</p>
+        <div class="result">The 2017 and 2023 El Niño seasons left <strong>320,000</strong> and <strong>326,000</strong> damaged homes, the highest since 2003. <strong>4 of the 5</strong> most exposed provinces are in Piura. The site crosses that record with the coming days' rain and flags where they overlap.</div>
+        <div class="plinks">
+          <a href="https://roddyhuarhua-hub.github.io/nino-peru/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2v16h16v2H3V3zm4 10h3v5H7v-5zm5-6h3v11h-3V7zm5 3h3v8h-3v-8z"/></svg>Use the tool</a>
+          <a href="https://github.com/roddyhuarhua-hub/nino-peru" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>Code and data</a>
+        </div>
+        <p class="tools">Python · pandas · geopandas · INDECI-SINPAD · Open-Meteo · GitHub Actions · GitHub Pages</p>
+      </div>
+    </article>
+
     <article class="project wide">
       <figure>
         <a href="https://github.com/roddyhuarhua-hub/mineria-formal-informal-peru" target="_blank" rel="noopener"><img src="../images/mineria_casos.jpg" alt="Bars: differences in health insurance, formal jobs, medical care and poverty between large-mine host districts and informal gold districts" loading="lazy" width="1400" height="980"></a>

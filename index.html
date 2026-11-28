@@ -177,9 +177,28 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 <section id="proyectos">
   <div class="wrap">
     <h2>Proyectos</h2>
-    <p class="lead">Cuatro preguntas sobre territorio y conflicto, respondidas con datos oficiales y código que cualquiera puede revisar.</p>
+    <p class="lead">Cinco preguntas sobre territorio, riesgo y conflicto, respondidas con datos oficiales y código que cualquiera puede revisar.</p>
 
     <div class="pgrid">
+    <article class="project wide">
+      <figure>
+        <a href="https://roddyhuarhua-hub.github.io/nino-peru/" target="_blank" rel="noopener"><img src="images/nino_lluvias.jpg" alt="Web con mapa del Perú en semáforo de lluvia y el pronóstico de 7 días para la provincia de Piura" loading="lazy" width="1400" height="1003"></a>
+        <figcaption>Herramienta pública: lluvia de 7 días por provincia, actualizada sola dos veces al día.</figcaption>
+      </figure>
+      <div>
+        <span class="tag">Herramienta pública · INDECI + Open-Meteo</span>
+        <h3>¿Lloverá fuerte en mi provincia? El Niño, sus daños y el pronóstico diario</h3>
+        <p class="qa"><b>Pregunta:</b> ¿qué provincias sufren más cuando llegan las lluvias de El Niño, y cómo avisar a tiempo a quienes viven allí?</p>
+        <p class="qa">Resumí más de 142 mil emergencias del INDECI (2003-2025) en un índice de exposición por provincia y lo uní a una web que descarga el pronóstico de Open-Meteo cada mañana y cada tarde con GitHub Actions, sin servidor ni costo.</p>
+        <div class="result">Los Niños de 2017 y 2023 dejaron <strong>320 mil</strong> y <strong>326 mil</strong> viviendas dañadas, las cifras más altas desde 2003. <strong>4 de las 5</strong> provincias más expuestas son de Piura. La web cruza ese historial con la lluvia de los próximos días y avisa dónde coinciden.</div>
+        <div class="plinks">
+          <a href="https://roddyhuarhua-hub.github.io/nino-peru/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2v16h16v2H3V3zm4 10h3v5H7v-5zm5-6h3v11h-3V7zm5 3h3v8h-3v-8z"/></svg>Usar la herramienta</a>
+          <a href="https://github.com/roddyhuarhua-hub/nino-peru" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>Código y datos</a>
+        </div>
+        <p class="tools">Python · pandas · geopandas · INDECI-SINPAD · Open-Meteo · GitHub Actions · GitHub Pages</p>
+      </div>
+    </article>
+
     <article class="project wide">
       <figure>
         <a href="https://github.com/roddyhuarhua-hub/mineria-formal-informal-peru" target="_blank" rel="noopener"><img src="images/mineria_casos.jpg" alt="Barras: diferencias en seguro de salud, empleo formal, atención médica y pobreza entre distritos de gran minería y de oro informal" loading="lazy" width="1400" height="980"></a>
